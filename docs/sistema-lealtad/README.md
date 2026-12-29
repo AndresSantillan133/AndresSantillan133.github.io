@@ -15,6 +15,7 @@ Plataforma web tipo marketplace (estilo Rappi) donde **cualquier negocio** (rest
 | 04 | [Forma de trabajo semanal](04-forma-de-trabajo.md) | Sprints, reuniones, calendario semanal, Git y Definition of Done |
 | 05 | [Reportes](05-reportes.md) | Qué se reporta, cuándo, quién y en qué formato |
 | 06 | [Plan de fases (roadmap)](06-plan-de-fases.md) | Fases del proyecto y entregables de cada una |
+| — | [Encuestas en Google Forms](encuestas/) | Script que crea las encuestas de clientes y negocios y el registro de entrevistas |
 | — | [Plantillas](plantillas/) | Reporte semanal, nota de entrevista, registro de decisiones, historia de usuario |
 
 ## Decisiones abiertas (resolver en las primeras 2 semanas)

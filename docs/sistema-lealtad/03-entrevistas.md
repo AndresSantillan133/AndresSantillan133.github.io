@@ -78,6 +78,8 @@
 
 ## 6. Encuesta en línea (clientes) — preguntas cerradas sugeridas
 
+> Las encuestas ya están listas para crearse en Google Forms: ver [encuestas/](encuestas/).
+
 - Edad, municipio/colonia.
 - Frecuencia de compra en negocios locales (escala).
 - Apps de pedidos que usa (opción múltiple).
